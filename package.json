@@ -1,0 +1,25 @@
+{
+  "name": "ai-toolbox",
+  "private": true,
+  "version": "0.0.1",
+  "packageManager": "pnpm@10.33.2",
+  "scripts": {
+    "dev": "pnpm -r --parallel run dev",
+    "build": "pnpm -r run build",
+    "lint": "pnpm -r run lint",
+    "web": "pnpm --filter web",
+    "api": "pnpm --filter api"
+  },
+  "engines": {
+    "node": ">=22"
+  },
+  "pnpm": {
+    "onlyBuiltDependencies": [
+      "@nestjs/core",
+      "sharp",
+      "unrs-resolver",
+      "@tailwindcss/oxide",
+      "esbuild"
+    ]
+  }
+}
